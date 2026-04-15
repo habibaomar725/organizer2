@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="view-transition" content="same-origin">
+    <title>Personal course organizer</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Instrument+Serif:ital@0;1&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Oswald:wght@200..700&family=PT+Sans+Narrow:wght@400;700&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+IE:wght@100..400&display=swap"
+        rel="stylesheet">
+    <link rel="html" href="index.html">
+    <link rel="html" href="courses.html">
+    <link rel="html" href="contact.html">
+    <link rel="stylesheet" href="CSS/index.css">
+</head>
+<body>
+    <nav>
+        <div class="coursetitle">
+            <h1>Personal course organizer</h1>
+        </div>
+        <div class="courselinks">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="courses.html">Your courses</a></li>
+                <li><a href="add.html">Add courses</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+            </ul>
+        </div>
+    </nav>
+    <div class="formcontainer">
+        <h2>Add course:</h2>
+        <div class="formcontent">
+            <form method="Get">
+                <label for="student name">Student name:</label>
+                <input type="text" name="student name">
+                <label for="student id">Student ID:</label>
+                <input type="number" name="student id">
+                <label for="course">Course name:</label>
+                <input type="text" name="course">
+                <label for="mentor">Mentor:</label>
+                <input type="text" name="mentor">
+                <label for="credit hours">Credit hours:</label>
+                <input type="text" name="credit hours">
+            </form>
+            <button>Submit</button>
+        </div>
+    </div>
+</body>
