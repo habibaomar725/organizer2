@@ -50,6 +50,7 @@ header .links ul {
 }
 header .links ul li {
     padding: 0px 5px;
+    font-weight: 100px;
     list-style: none;
 }
 header .container{
@@ -555,5 +556,17 @@ th {
     
     .contactcontent p {
         font-size: 12px;
+    }
+}
+@media screen and (max-width:600px) {
+    table{
+        display: table;
+        width: 1000px;
+        table-layout: auto;
+    }
+    .coursecontent{
+        width: 100%;
+        overflow-x: scroll;
+        display: block;
     }
 }
